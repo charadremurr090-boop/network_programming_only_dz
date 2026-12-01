@@ -86,3 +86,16 @@ hw03 (17.11)
 | GET | `/нет.txt` | 404 | text/plain |
 | GET | `/../server.c` | 400 (защита от `..`) | text/plain |
 
+# hw06 (27.11)
+
+Проверка сервера и чата + кадры:
+
+<img width="1444" height="830" alt="image" src="https://github.com/user-attachments/assets/822b3b76-d4e3-4c8d-8e7c-e67ba0eb32ad" />
+
+<img width="229" height="134" alt="image" src="https://github.com/user-attachments/assets/49e85922-9336-4dca-ad52-e36bd0f007a1" />
+
+Сравнение protobuf и JSON:
+
+<img width="698" height="162" alt="image" src="https://github.com/user-attachments/assets/86c780a3-1450-410e-ad6e-27d06d94a432" />
+
+
