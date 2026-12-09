@@ -109,3 +109,9 @@ hw03 (17.11)
 <img width="717" height="817" alt="image" src="https://github.com/user-attachments/assets/089c10ec-44eb-43a9-b5b3-f082193dd3fe" />
 
 (README и Эссе можно найти в папке hw06_2)
+
+# hw07 (26.11)
+
+Запуск сервера, клиента и бенчмарка (сделано на Python):
+
+<img width="768" height="798" alt="{44975596-BCA7-4353-8907-E278CEF6C249}" src="https://github.com/user-attachments/assets/701b8d1e-560f-4a6a-8a38-af0c6fbef204" />
