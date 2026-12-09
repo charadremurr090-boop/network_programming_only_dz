@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package greet;
+
+// 1. Unary один запрос - один ответ
+// 2. Server Streaming один запрос - поток ответов
+service Greeter {
+  rpc SayHello (HelloRequest) returns (HelloReply);
+  rpc SayHellos (HelloRequest) returns (stream HelloReply);
+}
+
+message HelloRequest {
+  string name = 1;
+  int32 count = 2;
+}
+
+message HelloReply {
+  string message = 1;
+}
