@@ -115,3 +115,34 @@ hw03 (17.11)
 Запуск сервера, клиента и бенчмарка (сделано на Python):
 
 <img width="768" height="798" alt="{44975596-BCA7-4353-8907-E278CEF6C249}" src="https://github.com/user-attachments/assets/701b8d1e-560f-4a6a-8a38-af0c6fbef204" />
+
+# hw09 (27.11)
+
+Хеши и HMAC:
+
+<img width="623" height="159" alt="image" src="https://github.com/user-attachments/assets/40dd1d9d-c308-4663-94ba-5f0d98f6c42e" />
+
+Сертификат:
+
+<img width="1901" height="283" alt="image" src="https://github.com/user-attachments/assets/3f105e89-a6d8-4660-a6c9-0144c1445b4b" />
+
+Сервер и проверка:
+
+<img width="405" height="49" alt="{B31653C0-E0FE-4F48-A904-BC72649E8A56}" src="https://github.com/user-attachments/assets/2c2fa54e-bf4b-4146-a1ec-41c6167166c1" />
+
+Клиент:
+
+<img width="823" height="1044" alt="{48B62B93-9B44-4DC6-9A0F-005D31EAA45B}" src="https://github.com/user-attachments/assets/3b39f480-7a13-4621-8b32-5dacd7128b5b" />
+
+<img width="863" height="642" alt="{2D9DF9C3-D1A0-460D-ADD6-AD242DE6A5EE}" src="https://github.com/user-attachments/assets/fc2d0fe0-aefc-4ea6-9ee8-add608c4975b" />
+
+<img width="290" height="87" alt="{CE50C8ED-24E1-496F-95D6-6E6871FA765D}" src="https://github.com/user-attachments/assets/c2f0ba75-14a1-46eb-b86a-4ad2f1a17350" />
+
+Сервер:
+
+<img width="422" height="111" alt="{9B574517-3EB4-4836-B93E-812AC554FB6A}" src="https://github.com/user-attachments/assets/1cb1901c-3fbc-46c3-ad12-4cd515a51896" />
+
+Разбор цепочки:
+
+Цепочка сервера состоит из одного самоподписанного сертификата (issuer = subject, глубина 0), поэтому клиент не доверяет ему без явного указания --cacert cert.pem. Имя localhost входит в SAN, срок действия — один год, так что проверки имени и срока проходят, а нарушена только цепочка доверия до корня из хранилища.
+
