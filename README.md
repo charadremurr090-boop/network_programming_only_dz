@@ -163,3 +163,24 @@ hw03 (17.11)
 Эссе: 
 
 Для такого API выбран JWT, потому что токен проверяется по подписи без хранилища сессий. Недостаток в том, что токен нельзя отозвать до истечения срока, поэтому срок жизни короткий
+
+# hw_11 (18.12)
+
+SQL-инъекция:
+
+<img width="713" height="281" alt="image" src="https://github.com/user-attachments/assets/75743ed5-0a99-4bef-9dd5-72bb181b934c" />
+
+Очередь соединений:
+
+(Сервер)
+
+<img width="588" height="84" alt="image" src="https://github.com/user-attachments/assets/185da59e-3da0-4bf5-8ba3-beead31b1ddb" />
+<img width="196" height="77" alt="{49663945-61C7-4C21-87C9-6CFE555CA805}" src="https://github.com/user-attachments/assets/156c6a87-3c7a-40c2-8ae0-3a66031d659e" />
+
+(Клиент)
+
+<img width="291" height="210" alt="{07012487-CCD0-4F43-BB99-12E6E07C3889}" src="https://github.com/user-attachments/assets/8988a6dc-f352-488a-93b3-3682277d805e" />
+
+
+
+
