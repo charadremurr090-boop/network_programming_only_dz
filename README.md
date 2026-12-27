@@ -181,6 +181,26 @@ SQL-инъекция:
 
 <img width="291" height="210" alt="{07012487-CCD0-4F43-BB99-12E6E07C3889}" src="https://github.com/user-attachments/assets/8988a6dc-f352-488a-93b3-3682277d805e" />
 
+# hw_12 (21.12)
+
+Накладные расходы и MTU:
+
+<img width="545" height="428" alt="{3D37B82F-9BDB-41DB-B59B-4220DC5731FB}" src="https://github.com/user-attachments/assets/9d91fa2d-97d7-4d42-a3c2-1092e80eed28" />
+
+Создаём ключи и после добавляем их по принципу:
+<nodeA_private_key> → содержимое privatekey_A
+<nodeB_public_key> → содержимое publickey_B
+
+<img width="498" height="192" alt="image" src="https://github.com/user-attachments/assets/138af2fa-968f-4c19-8669-e82fffb0887c" />
+
+<img width="493" height="119" alt="{62C174EC-C5DF-452E-8100-792080CE4D78}" src="https://github.com/user-attachments/assets/1fc35e38-b5dd-42e9-9cdf-fb807e39e6f8" />
+
+Тест соединения:
+
+<img width="592" height="688" alt="{9F4C3222-CF0F-4C95-B2E9-F005C775D750}" src="https://github.com/user-attachments/assets/67f453c8-7eb3-4002-93b2-ae3a258c05fb" />
+<img width="658" height="755" alt="{324E322E-2B77-4278-A876-C454B54A95F8}" src="https://github.com/user-attachments/assets/a0401d20-37ac-41e0-b429-9f1f26f8b1ee" />
+<img width="451" height="229" alt="{267A4876-15F2-4E65-9BF1-41EDAC3E2293}" src="https://github.com/user-attachments/assets/ba4ba444-9ba2-4f74-b6bd-33d4c8fd0d4b" />
+
 
 
 
