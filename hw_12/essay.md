@@ -1,0 +1,1 @@
+For a single remote employee I would choose WireGuard. Its codebase is about 4,000 lines versus roughly 100,000 for OpenVPN, which lowers the attack surface and makes the config a single short file with two keys. The tradeoff: WireGuard has no built-in TCP fallback for networks that block UDP, where OpenVPN's TCP 443 mode is more flexible.
