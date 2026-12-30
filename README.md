@@ -201,6 +201,25 @@ SQL-инъекция:
 <img width="658" height="755" alt="{324E322E-2B77-4278-A876-C454B54A95F8}" src="https://github.com/user-attachments/assets/a0401d20-37ac-41e0-b429-9f1f26f8b1ee" />
 <img width="451" height="229" alt="{267A4876-15F2-4E65-9BF1-41EDAC3E2293}" src="https://github.com/user-attachments/assets/ba4ba444-9ba2-4f74-b6bd-33d4c8fd0d4b" />
 
+# hw_13 (22.12)
 
+DHT-таблица:
+
+<img width="448" height="389" alt="image" src="https://github.com/user-attachments/assets/cf513f3b-f247-442d-8509-655635cd9b09" />
+
+Таблица IPC:
+
+<img width="438" height="52" alt="{F7498ABA-FA02-4F67-A697-C32022004586}" src="https://github.com/user-attachments/assets/e1b198d4-daac-4918-a1ea-b0b37f809c84" />
+
+Unix domain socket бенчмарк:
+
+<img width="435" height="53" alt="{E8C7AB4E-EA33-42B1-BC57-61617FACD7BC}" src="https://github.com/user-attachments/assets/95062b79-368d-4bf7-8cff-c23f16d7612a" />
+
+<img width="1191" height="400" alt="image" src="https://github.com/user-attachments/assets/8ebc10fd-0b44-4408-b7f1-a4ddd1aceab1" />
+
+
+Shared memory бенчмарк:
+
+<img width="490" height="344" alt="{9E56DE54-5440-49E3-BE83-EC861520F782}" src="https://github.com/user-attachments/assets/b23a15c0-636f-4315-a0a2-3d0e800ddb5e" />
 
 
